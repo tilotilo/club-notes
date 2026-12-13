@@ -386,7 +386,7 @@ window.addEventListener("keydown", (e) => {
 });
 
 /* ============ Circle of Fourths auto-advance ============ */
-const CYCLE4 = ["C","F","A#","D#","G#","C#","F#","B","E","A","D","G"];
+const CYCLE4 = ["C","F","Bb","Eb","Ab","Db","Gb","B","E","A","D","G"];
 
 let cycleEnabled = false;
 let cycleStepBeats = 8;
